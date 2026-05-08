@@ -1,4 +1,6 @@
 ## Hi there 👋
+I am from China
+I am currently studying Open Source Software Development and Applications.
 
 <!--
 **jxy95271998/jxy95271998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
