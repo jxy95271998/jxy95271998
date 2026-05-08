@@ -1,7 +1,11 @@
 ## Hi there 👋
-I am from China
-I am currently studying Open Source Software Development and Applications.
-
+🔭 I’m currently working on small open-source projects and programming practice. 
+🌱 I’m currently learning Open Source Software Development and Applications. 
+👯 I’m looking to collaborate on beginner-friendly open-source projects. 
+🤔 I’m looking for help with Git, GitHub, and software development skills. 
+💬 Ask me about Python, programming basics, and student life in Korea. 
+📫 How to reach me: jxy95271998@example.com 
+⚡ Fun fact: I’m from China and currently studying in Korea.
 <!--
 **jxy95271998/jxy95271998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
